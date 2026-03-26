@@ -1,0 +1,8 @@
+policies/*.pdf
+policies/*.txt
+policies/*.docx
+policies/metadata.json
+__pycache__/
+*.pyc
+.env
+venv/
